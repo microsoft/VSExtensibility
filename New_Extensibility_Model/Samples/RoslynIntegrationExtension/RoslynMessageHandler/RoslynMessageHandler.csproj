@@ -7,6 +7,6 @@
 	</PropertyGroup>
 
 	<ItemGroup>
-		<PackageReference Include="Microsoft.VisualStudio.Extensibility.CodeAnalysis.Server" Version="18.13.458" />
+		<PackageReference Include="Microsoft.VisualStudio.Extensibility.CodeAnalysis.Server" Version="18.13.1091" />
 	</ItemGroup>
 </Project>
