@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.VisualStudio.Sdk.Build/18.11.1098">
+	<PropertyGroup>
+		<TargetFrameworks>vs18_13</TargetFrameworks>
+		<ExtensionType>VisualStudio.Extensibility</ExtensionType>
+		<Nullable>enable</Nullable>
+		<LangVersion>14</LangVersion>
+		<NeutralLanguage>en-US</NeutralLanguage>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Microsoft.VisualStudio.Extensibility.CodeAnalysis" Version="18.13.1091" PrivateAssets="all" />
+		<ProjectReference Include="..\RoslynMessageHandler\RoslynMessageHandler.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Page Remove="AssemblyInfoPopup.xaml" />
+		<EmbeddedResource Include="AssemblyInfoPopup.xaml" />
+	</ItemGroup>
+</Project>

@@ -4,18 +4,14 @@
     <Project Path="CompositeExtension/CompositeExtension/CompositeExtension.csproj">
       <Deploy />
     </Project>
-    <Project Path="CompositeExtension/OutOfProcComponent/OutOfProcComponent.csproj">
-      <Deploy Solution="Release|*" />
-    </Project>
+    <Project Path="CompositeExtension/OutOfProcComponent/OutOfProcComponent.csproj" />
   </Folder>
   <Folder Name="/ExtensionWithTraditionalComponents/">
     <File Path="ExtensionWithTraditionalComponents/README.md" />
     <Project Path="ExtensionWithTraditionalComponents/Container/Container.csproj">
       <Deploy />
     </Project>
-    <Project Path="ExtensionWithTraditionalComponents/Extension/Extension.csproj">
-      <Deploy Solution="Release|*" />
-    </Project>
+    <Project Path="ExtensionWithTraditionalComponents/Extension/Extension.csproj" />
   </Folder>
   <Folder Name="/MemoryStreamDebugVisualizer/">
     <Project Path="MemoryStreamDebugVisualizer/MemoryStreamObjectSource/MemoryStreamObjectSource.csproj" />
@@ -40,6 +36,13 @@
       <Deploy />
     </Project>
     <Project Path="RegexMatchDebugVisualizer/RegexMatchObjectSource/RegexMatchObjectSource.csproj" />
+  </Folder>
+  <Folder Name="/RoslynIntegrationExtension/">
+    <File Path="RoslynIntegrationExtension/README.md" />
+    <Project Path="RoslynIntegrationExtension/RoslynIntegrationExtension/RoslynIntegrationExtension.csproj">
+      <Deploy />
+    </Project>
+    <Project Path="RoslynIntegrationExtension/RoslynMessageHandler/RoslynMessageHandler.csproj" />
   </Folder>
   <Folder Name="/Solution Items/">
     <File Path="Directory.Build.props" />
@@ -88,7 +91,7 @@
     <Deploy />
   </Project>
   <Project Path="LanguageConfigurationSample/LanguageConfigurationSample.csproj">
-    <Deploy Solution="Debug|*" />
+    <Deploy />
   </Project>
   <Project Path="MarkdownLinter/MarkdownLinter.csproj">
     <Deploy />
