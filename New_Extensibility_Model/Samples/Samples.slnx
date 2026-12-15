@@ -5,7 +5,7 @@
       <Deploy />
     </Project>
     <Project Path="CompositeExtension/OutOfProcComponent/OutOfProcComponent.csproj">
-      <Deploy />
+      <Deploy Solution="Release|*" />
     </Project>
   </Folder>
   <Folder Name="/ExtensionWithTraditionalComponents/">
@@ -14,7 +14,7 @@
       <Deploy />
     </Project>
     <Project Path="ExtensionWithTraditionalComponents/Extension/Extension.csproj">
-      <Deploy />
+      <Deploy Solution="Release|*" />
     </Project>
   </Folder>
   <Folder Name="/MemoryStreamDebugVisualizer/">
@@ -86,6 +86,9 @@
   </Project>
   <Project Path="InsertGuid/InsertGuid.csproj">
     <Deploy />
+  </Project>
+  <Project Path="LanguageConfigurationSample/LanguageConfigurationSample.csproj">
+    <Deploy Solution="Debug|*" />
   </Project>
   <Project Path="MarkdownLinter/MarkdownLinter.csproj">
     <Deploy />
